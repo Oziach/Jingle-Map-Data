@@ -1,0 +1,9306 @@
+  {
+    "position": {
+      "x": 3293,
+      "y": 3847,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Callisto's Den",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3321,
+      "y": 3796,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Silk Chasm",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3223,
+      "y": 3786,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Vet'ion's Rest",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3116,
+      "y": 3672,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Hunter's End",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3183,
+      "y": 3740,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Web Chasm",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3179,
+      "y": 3679,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Skeletal Tomb",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3239,
+      "y": 3234,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Lumbridge",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3211,
+      "y": 3450,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Varrock",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3217,
+      "y": 3321,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Kingdom of\nMisthalin",
+    "fontScale": 2,
+    "fontColor": "#FF981F"
+  },
+  {
+    "position": {
+      "x": 3313,
+      "y": 3171,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Al Kharid",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3358,
+      "y": 3237,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Emir's\nArena",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3304,
+      "y": 3126,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Shantay\nPass",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3275,
+      "y": 3227,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Toll\nGate",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3105,
+      "y": 3099,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Tutorial Island",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3047,
+      "y": 3221,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Port\nSarim",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2989,
+      "y": 3355,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Falador",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3098,
+      "y": 3488,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Edgeville",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2779,
+      "y": 3174,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Brimhaven",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2860,
+      "y": 3059,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Karamja",
+    "fontScale": 2,
+    "fontColor": "#FF981F"
+  },
+  {
+    "position": {
+      "x": 2839,
+      "y": 3271,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Crandor",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2850,
+      "y": 3379,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Entrana",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3120,
+      "y": 3267,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Draynor\nVillage",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3126,
+      "y": 3244,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Jail",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3080,
+      "y": 3250,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Market",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3108,
+      "y": 3345,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Draynor\nManor",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3063,
+      "y": 3416,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Barbarian\nVillage",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3291,
+      "y": 3022,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Desert Mining\nCamp",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3170,
+      "y": 3038,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Bedabin\nCamp",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3361,
+      "y": 3345,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Exam Centre",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3365,
+      "y": 3419,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Digsite",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3308,
+      "y": 3507,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Lumber Yard",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3213,
+      "y": 3483,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Palace",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3168,
+      "y": 3477,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Grand Exchange",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3137,
+      "y": 3437,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Cooks'\nGuild",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3052,
+      "y": 3477,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Monastery",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3016,
+      "y": 3441,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Dwarven\nMine",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3009,
+      "y": 3487,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ice\nMountain",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3018,
+      "y": 3522,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Black Knights'\nFortress",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2963,
+      "y": 3502,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Goblin\nVillage",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2961,
+      "y": 3345,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "White Knights'\nCastle",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3005,
+      "y": 3379,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Park",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3020,
+      "y": 3344,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Mining Guild",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2988,
+      "y": 3412,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Kingdom of\nAsgarnia",
+    "fontScale": 2,
+    "fontColor": "#FF981F"
+  },
+  {
+    "position": {
+      "x": 2907,
+      "y": 3336,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Dark Wizards'\nTower",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3429,
+      "y": 3555,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Slayer\nTower",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2931,
+      "y": 3248,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Melzar's\nMaze",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2960,
+      "y": 3222,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Rimmington",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3112,
+      "y": 3153,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Wizards' Tower",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3195,
+      "y": 3183,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Lumbridge\nSwamp",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2775,
+      "y": 3287,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Fishing\nPlatform",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2794,
+      "y": 3066,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Tai Bwo\nWannai",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2849,
+      "y": 2986,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Shilo Village",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2990,
+      "y": 3055,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ship Yard",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2764,
+      "y": 2979,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Cairn Isle",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2844,
+      "y": 2923,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Kharazi Jungle",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3238,
+      "y": 3610,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Chaos\nTemple",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3167,
+      "y": 3673,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Graveyard of\nShadows",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3036,
+      "y": 3689,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Bandit\nCamp",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3030,
+      "y": 3633,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Dark Warriors'\nFortress",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2966,
+      "y": 3697,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ruins",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2977,
+      "y": 3753,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "The Forgotten\nCemetery",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3164,
+      "y": 3735,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ruins",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3246,
+      "y": 3746,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Bone Yard",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3199,
+      "y": 3824,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Lava Dragon\nIsle",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3144,
+      "y": 3781,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Wilderness",
+    "fontScale": 2,
+    "fontColor": "#FF981F"
+  },
+  {
+    "position": {
+      "x": 3079,
+      "y": 3848,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Lava Maze",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2972,
+      "y": 3919,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Frozen Waste\nPlateau",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3005,
+      "y": 3950,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Agility Training\nArea",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3043,
+      "y": 3948,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Pirates'\nHideout",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3107,
+      "y": 3933,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Mage Arena",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3149,
+      "y": 3941,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Deserted\nKeep",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3187,
+      "y": 3939,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Resource Area",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3236,
+      "y": 3945,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Scorpion\nPit",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3286,
+      "y": 3931,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Rogues' Castle",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3293,
+      "y": 3884,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Demonic\nRuins",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3379,
+      "y": 3893,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Fountain\nof Rune",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2934,
+      "y": 3526,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Chaos\nTemple",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2894,
+      "y": 3501,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Heroes'\nGuild",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2925,
+      "y": 3473,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Druids'\nCircle",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2900,
+      "y": 3458,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Taverley",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2849,
+      "y": 3492,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "White Wolf\nMountain",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2821,
+      "y": 3432,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Catherby",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2763,
+      "y": 3505,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Camelot\nCastle",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2692,
+      "y": 3489,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Seers'\nVillage",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2739,
+      "y": 3551,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Sinclair Mansion",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2744,
+      "y": 3445,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Flax",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2767,
+      "y": 3443,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Beehives",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2718,
+      "y": 3415,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Sorcerer's Tower",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2770,
+      "y": 3399,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Keep\nLe Faye",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2737,
+      "y": 3374,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Legends'\nGuild",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2626,
+      "y": 3440,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Hemenster",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2647,
+      "y": 3480,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "McGrubor's\nWood",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2600,
+      "y": 3491,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Coal\nTrucks",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2607,
+      "y": 3403,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Fishing\nGuild",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2578,
+      "y": 3370,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Kingdom of\nKandarin",
+    "fontScale": 2,
+    "fontColor": "#FF981F"
+  },
+  {
+    "position": {
+      "x": 2597,
+      "y": 3298,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "East\nArdougne",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2524,
+      "y": 3308,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "West\nArdougne",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2519,
+      "y": 3370,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Combat\nTraining\nCamp",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2481,
+      "y": 3426,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Agility\nTraining\nArea",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2433,
+      "y": 3454,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Tree Gnome\nStronghold",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2469,
+      "y": 3504,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Grand Tree",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2419,
+      "y": 3513,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Swamp",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2401,
+      "y": 3487,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Gnome Ball\nField",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2534,
+      "y": 3538,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Agility Training\nArea",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2558,
+      "y": 3561,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Barbarian\nOutpost",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2443,
+      "y": 3315,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Underground\nPass",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2522,
+      "y": 3232,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Battlefield",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2515,
+      "y": 3462,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Baxtorian\nFalls",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2528,
+      "y": 3174,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Tree Gnome\nVillage",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2594,
+      "y": 3162,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Fight\nArena",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2659,
+      "y": 3189,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Port\nKhazard",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2549,
+      "y": 3091,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Yanille",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2589,
+      "y": 3077,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Wizards'\nGuild",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2608,
+      "y": 3120,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Nightmare\nZone",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2440,
+      "y": 3151,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Observatory",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2669,
+      "y": 3243,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Necromancer",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2528,
+      "y": 3046,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Gu'Tanoth",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2546,
+      "y": 2950,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Feldip\nHills",
+    "fontScale": 2,
+    "fontColor": "#FF981F"
+  },
+  {
+    "position": {
+      "x": 2570,
+      "y": 2858,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Corsair\nCove",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2457,
+      "y": 2848,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Myths'\nGuild",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2614,
+      "y": 3273,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ardougne\nZoo",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3552,
+      "y": 3432,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Morytania",
+    "fontScale": 2,
+    "fontColor": "#FF981F"
+  },
+  {
+    "position": {
+      "x": 3446,
+      "y": 3385,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Mort Myre\nSwamp",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3491,
+      "y": 3487,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Canifis",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3403,
+      "y": 3437,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "River\nSalve",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3167,
+      "y": 3350,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "River Lum",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3362,
+      "y": 3485,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Silvarea",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3414,
+      "y": 3489,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Paterdomus\nTemple",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2815,
+      "y": 3193,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Agility\nArena",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2895,
+      "y": 3549,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Burthorpe",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2865,
+      "y": 3592,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Death\nPlateau",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2240,
+      "y": 3264,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Tirannwn",
+    "fontScale": 2,
+    "fontColor": "#FF981F"
+  },
+  {
+    "position": {
+      "x": 2243,
+      "y": 3186,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Isafdar",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2339,
+      "y": 3295,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Arandar",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2240,
+      "y": 3328,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Prifddinas",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2180,
+      "y": 3147,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Tyras\nCamp",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2196,
+      "y": 3257,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Iorwerth\nCamp",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2892,
+      "y": 3678,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Trollheim",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2844,
+      "y": 3684,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Troll\nStronghold",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3491,
+      "y": 3281,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Mort'ton",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3500,
+      "y": 3384,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "The\nHollows",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2241,
+      "y": 3098,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Poison Waste",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2432,
+      "y": 3111,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Castle Wars",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3201,
+      "y": 3354,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Champions'\nGuild",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2672,
+      "y": 3681,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Rellekka",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2765,
+      "y": 3608,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Golden\nApple Tree",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2514,
+      "y": 3628,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Lighthouse",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2679,
+      "y": 3646,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Fremennik\nProvince",
+    "fontScale": 2,
+    "fontColor": "#FF981F"
+  },
+  {
+    "position": {
+      "x": 2921,
+      "y": 3282,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Crafting\nGuild",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3580,
+      "y": 3488,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Haunted\nWoods",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2545,
+      "y": 3879,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Miscellania",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2609,
+      "y": 3874,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Etceteria",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2755,
+      "y": 2755,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ape Atoll",
+    "fontScale": 2,
+    "fontColor": "#FF981F"
+  },
+  {
+    "position": {
+      "x": 2915,
+      "y": 2723,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Crash\nIsland",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2763,
+      "y": 2784,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Marim",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3551,
+      "y": 3551,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Fenkenstrain's\nCastle",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3502,
+      "y": 3572,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Mausoleum",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2782,
+      "y": 3863,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Trollweiss\nMountain",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3444,
+      "y": 3243,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Abandoned\nMine",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3479,
+      "y": 3098,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ruins of\nUzer",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3371,
+      "y": 3068,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "River\nElid",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3226,
+      "y": 3099,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Kalphite\nLair",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3331,
+      "y": 3120,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Kalphite\nCave",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3356,
+      "y": 2980,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Pollnivneach",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3175,
+      "y": 2977,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Bandit\nCamp",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3233,
+      "y": 2900,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Jaldraocht\nPyramid",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3234,
+      "y": 2783,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Menaphos",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3298,
+      "y": 2783,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Sophanem",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3365,
+      "y": 2845,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Jaleustrophos\nPyramid",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3569,
+      "y": 3408,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Graveyard",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3673,
+      "y": 3487,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Port\nPhasmatys",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3659,
+      "y": 3520,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ectofuntus",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2784,
+      "y": 3670,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Mountain\nCamp",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3311,
+      "y": 2930,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Kharidian\nDesert",
+    "fontScale": 2,
+    "fontColor": "#FF981F"
+  },
+  {
+    "position": {
+      "x": 2857,
+      "y": 3809,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ice path",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2912,
+      "y": 3744,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "God Wars\nDungeon",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3566,
+      "y": 3291,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Barrows",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2464,
+      "y": 3047,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Jiggig",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2990,
+      "y": 3118,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Mudskipper\nPoint",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3429,
+      "y": 2902,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Nardah",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3363,
+      "y": 3303,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Mage\nTraining\nArena",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2714,
+      "y": 3713,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Keldagrim\nEntrance",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2522,
+      "y": 3756,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Waterbirth\nIsland",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2346,
+      "y": 3180,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Lletya",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3497,
+      "y": 3219,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Burgh de Rott",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3172,
+      "y": 2904,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Quarry",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2435,
+      "y": 3355,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Outpost",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3725,
+      "y": 3028,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Mos Le'Harmless",
+    "fontScale": 2,
+    "fontColor": "#FF981F"
+  },
+  {
+    "position": {
+      "x": 3786,
+      "y": 2998,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Trouble\nBrewing",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2664,
+      "y": 3441,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ranging\nGuild",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3808,
+      "y": 3560,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Dragontooth\nIsland",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2345,
+      "y": 3693,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Piscatoris\nFishing\nColony",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2624,
+      "y": 3963,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Here be\npenguins",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2635,
+      "y": 2680,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Void Knights'\nOutpost",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2141,
+      "y": 3877,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Lunar Isle",
+    "fontScale": 2,
+    "fontColor": "#FF981F"
+  },
+  {
+    "position": {
+      "x": 2206,
+      "y": 3815,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Pirates' Cove",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2155,
+      "y": 3122,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Port\nTyras",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3553,
+      "y": 3360,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Castle\nDrakan",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3626,
+      "y": 3363,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Darkmeyer",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3619,
+      "y": 3263,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Meiyerditch",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2710,
+      "y": 3291,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Witchaven",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2854,
+      "y": 3564,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Warriors'\nGuild",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2895,
+      "y": 3164,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Musa Point",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2337,
+      "y": 3486,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Eagles'\nPeak",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2376,
+      "y": 3607,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Falconer",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2519,
+      "y": 3574,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Barbarian\nAssault",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2681,
+      "y": 4045,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Iceberg",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2687,
+      "y": 2642,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Pest\nControl",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2320,
+      "y": 3821,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Neitiznot",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2392,
+      "y": 3822,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Jatizso",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2367,
+      "y": 3879,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Fremennik Isles",
+    "fontScale": 2,
+    "fontColor": "#FF981F"
+  },
+  {
+    "position": {
+      "x": 2650,
+      "y": 3213,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Tower of\nLife",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2573,
+      "y": 3242,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Clock Tower",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2603,
+      "y": 3218,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Monastery",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3808,
+      "y": 2863,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Harmony",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2692,
+      "y": 3168,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Trawler",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2502,
+      "y": 3489,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Otto's\nGrotto",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3129,
+      "y": 3621,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Clan Wars",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3142,
+      "y": 3645,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Last Man\nStanding",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2201,
+      "y": 3068,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Zul-Andra",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2270,
+      "y": 3074,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Zulrah's\nshrine",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1600,
+      "y": 3700,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Kingdom of\nGreat Kourend",
+    "fontScale": 2,
+    "fontColor": "#FF981F"
+  },
+  {
+    "position": {
+      "x": 1678,
+      "y": 3752,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Arceuus",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1750,
+      "y": 3607,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Hosidius",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1503,
+      "y": 3798,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Lovakengj",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1824,
+      "y": 3704,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Port\nPiscarilius",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1536,
+      "y": 3552,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Shayzien",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1624,
+      "y": 3826,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Library",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1696,
+      "y": 3880,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Dark\nAltar",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1446,
+      "y": 3885,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Sulphur\nMine",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1496,
+      "y": 3846,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Blast Mine",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1428,
+      "y": 3840,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Lovakite\nMine",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1573,
+      "y": 3822,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Tower of\nMagic",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1640,
+      "y": 3626,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Mess",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1702,
+      "y": 3520,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Saltpetre",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1806,
+      "y": 3507,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Tithe Farm",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1718,
+      "y": 3470,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Charcoal\nBurners",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1509,
+      "y": 3617,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Infirmary",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1503,
+      "y": 3707,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Lizardman\nCanyon",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1546,
+      "y": 3633,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Combat\nRing",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1495,
+      "y": 3561,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Graveyard of\nHeroes",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1435,
+      "y": 3710,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Shamans",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1808,
+      "y": 3560,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Vinery",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1613,
+      "y": 3490,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Woodcutting\nGuild",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1630,
+      "y": 3968,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Doors of\nDinh",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1630,
+      "y": 4011,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "The\nWintertodt",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1558,
+      "y": 3892,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Settlement\nRuins",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1696,
+      "y": 3936,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Fishing Hamlet",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1510,
+      "y": 3434,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Land's\nEnd",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1580,
+      "y": 3530,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Xeric's\nLook out",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1553,
+      "y": 3456,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Kourend\nWoodland",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1570,
+      "y": 3940,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Unmarked\nGrave",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1760,
+      "y": 3424,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Crabclaw\nIsle",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1395,
+      "y": 3539,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Shayziens'\nWall",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1381,
+      "y": 3470,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Lacerta\nFalls",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1311,
+      "y": 3618,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Xeric's\nShrine",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1308,
+      "y": 3548,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Lizardman\nSettlement",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1248,
+      "y": 3552,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Mount\nQuidamortem",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1445,
+      "y": 3679,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Chasm of Fire",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3721,
+      "y": 3781,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Fossil\nIsland",
+    "fontScale": 2,
+    "fontColor": "#FF981F"
+  },
+  {
+    "position": {
+      "x": 3730,
+      "y": 3821,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Museum\nCamp",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3680,
+      "y": 3781,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Tar\nSwamp",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3690,
+      "y": 3861,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Mushroom\nForest",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3780,
+      "y": 3871,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "House\non the\nHill",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3780,
+      "y": 3781,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Volcano",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1510,
+      "y": 3664,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Shayzien\nEncampment",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2272,
+      "y": 4066,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ungael",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3567,
+      "y": 4003,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Lithkren",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1488,
+      "y": 3636,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "War Tent",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1842,
+      "y": 3748,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Foodhall",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1626,
+      "y": 3676,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Kourend\nCastle",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1265,
+      "y": 3649,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Kebos\nLowlands",
+    "fontScale": 2,
+    "fontColor": "#FF981F"
+  },
+  {
+    "position": {
+      "x": 3718,
+      "y": 3330,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Slepe",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3662,
+      "y": 3220,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ver Sinhaza",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3726,
+      "y": 3360,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Crombwick\nManor",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2878,
+      "y": 3940,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Weiss",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1483,
+      "y": 3758,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Lovakengj\nAssembly",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1385,
+      "y": 3830,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "The Forsaken\nTower",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1311,
+      "y": 3808,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Mount\nKaruulm",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1249,
+      "y": 3739,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Farming Guild",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1368,
+      "y": 3718,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Battlefront",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1312,
+      "y": 3670,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Molch",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1255,
+      "y": 3622,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Kebos Swamp",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1374,
+      "y": 3650,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Lake Molch",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1260,
+      "y": 3672,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "River Molch",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1675,
+      "y": 3575,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Forthos Ruin",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1668,
+      "y": 3675,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Kingstown",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3279,
+      "y": 3659,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Larran's\nChest",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3019,
+      "y": 3959,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Larran's\nChest",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2537,
+      "y": 3398,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "River\nDougne",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1615,
+      "y": 3594,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "River\nHos",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2199,
+      "y": 3409,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Gwenith",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2467,
+      "y": 4011,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Island\nof Stone",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3697,
+      "y": 3188,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Icyene\nGraveyard",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3151,
+      "y": 3635,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ferox\nEnclave",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3413,
+      "y": 3182,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Citharede\nAbbey",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3038,
+      "y": 3294,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "South Falador\nFarm",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2209,
+      "y": 2878,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Isle of Souls",
+    "fontScale": 2,
+    "fontColor": "#FF981F"
+  },
+  {
+    "position": {
+      "x": 2207,
+      "y": 2932,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Soul Wars\nArena",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2210,
+      "y": 2851,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Soul Wars\nLobby",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2207,
+      "y": 2915,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Soul\nObelisk",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2163,
+      "y": 2902,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Western\nGraveyard",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2254,
+      "y": 2929,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Eastern\nGraveyard",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2128,
+      "y": 2909,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Blue\nBase",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2287,
+      "y": 2919,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Red\nBase",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2127,
+      "y": 2893,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Avatar of\nCreation",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2287,
+      "y": 2935,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Avatar of\nDestruction",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3171,
+      "y": 2841,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ruins of\nUnkah",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3123,
+      "y": 2839,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Sea Spirit\nDock",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3015,
+      "y": 2975,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Tempoross\nCove",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1445,
+      "y": 3615,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Giant\nPit",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1449,
+      "y": 3514,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ruins\nof Morra",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1583,
+      "y": 3602,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Shayzia\nRuin",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1630,
+      "y": 3930,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Northern\nTundras",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1842,
+      "y": 3892,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "River\nof Souls",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3109,
+      "y": 3025,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "The Node",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3413,
+      "y": 2832,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ruins of\nUllek",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3335,
+      "y": 2730,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Necropolis",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3376,
+      "y": 3164,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Giants'\nPlateau",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2331,
+      "y": 3604,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Piscatoris",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2846,
+      "y": 3736,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Troll\nCountry",
+    "fontScale": 2,
+    "fontColor": "#FF981F"
+  },
+  {
+    "position": {
+      "x": 3512,
+      "y": 2973,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ancient\nVault",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3489,
+      "y": 3043,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Uzer\nOasis",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3288,
+      "y": 2798,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Jalsavrah\nPyramid",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3365,
+      "y": 2705,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Jaltevas\nPyramid",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3424,
+      "y": 4088,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Daimon's\nCrater",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3424,
+      "y": 4121,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Frozen Temple",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3382,
+      "y": 4053,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Huntsman's\nWood",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3473,
+      "y": 4036,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Tower of\nBounty",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3141,
+      "y": 3622,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Bounty Hunter",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1155,
+      "y": 3391,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "The\nStranglewood",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1175,
+      "y": 3430,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Temple",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1130,
+      "y": 3420,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ritual\nSite",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3046,
+      "y": 3380,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Party Room",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1510,
+      "y": 3195,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Kingdom of\nVarlamore",
+    "fontScale": 2,
+    "fontColor": "#FF981F"
+  },
+  {
+    "position": {
+      "x": 1713,
+      "y": 3127,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Civitas illa\nFortis",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1618,
+      "y": 3020,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Avium\nSavannah",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1445,
+      "y": 3164,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ralos'\nRise",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1516,
+      "y": 2990,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Sunset\nCoast",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1825,
+      "y": 3109,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Fortis\nColosseum",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1760,
+      "y": 3146,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Fortis\nCothon",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1737,
+      "y": 3105,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Park",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1681,
+      "y": 3108,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Bazaar",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1681,
+      "y": 3166,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Sunrise\nPalace",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1713,
+      "y": 3165,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Grand\nMuseum",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1645,
+      "y": 3150,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Kualti\nHeadquarters",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1707,
+      "y": 3064,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Outer Fortis",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1562,
+      "y": 3154,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Fortis Aqueduct",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1570,
+      "y": 3127,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ortus\nFarm",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1450,
+      "y": 3190,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "The\nTeomat",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1436,
+      "y": 3124,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Cam Torum\nEntrance",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1558,
+      "y": 3048,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Hunter\nGuild",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1686,
+      "y": 2991,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Locus\nOasis",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1740,
+      "y": 2969,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Stonecutter\nOutpost",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1640,
+      "y": 2921,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Colossal Wyrm\nRemains",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1375,
+      "y": 3117,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "River\nVarla",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1624,
+      "y": 3200,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "River Ortus",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1391,
+      "y": 2942,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Aldarin",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1384,
+      "y": 2866,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Mistrock",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1506,
+      "y": 3241,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Quetzacalli\nGorge",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1570,
+      "y": 3241,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "The\nProudspire",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1512,
+      "y": 3288,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "The\nDarkfrost",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1442,
+      "y": 3250,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Mons\nGratia",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1635,
+      "y": 3296,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Salvager\nOverlook",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1360,
+      "y": 2922,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Moonrise Brewery\nand Winery",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1697,
+      "y": 3257,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Twilight\nTemple",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1641,
+      "y": 3225,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Tower of\nAscension",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1572,
+      "y": 3311,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Shipwreck\nCove",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1311,
+      "y": 2920,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Darkmoon\nRavine",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1448,
+      "y": 2933,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Villa\nLucens",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1743,
+      "y": 5375,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Lower level",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 1738,
+      "y": 5356,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Waterfiends",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1773,
+      "y": 5332,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Brutal green\ndragons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2700,
+      "y": 9774,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Shadow\nwarriors",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2719,
+      "y": 9744,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Pit scorpions",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2699,
+      "y": 9688,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Hobgoblins",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2644,
+      "y": 9702,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ardougne\nSewers",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2675,
+      "y": 9682,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Zombies & rocks",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2659,
+      "y": 9635,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Rat Pits",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2569,
+      "y": 9753,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Bats",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2585,
+      "y": 9738,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ogres",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2586,
+      "y": 9608,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ogres",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2583,
+      "y": 9659,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Dungeon\nrats",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2606,
+      "y": 9638,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Spiders",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2594,
+      "y": 9823,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Here be\ngoblins",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2976,
+      "y": 9632,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Rat Pits",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2930,
+      "y": 9644,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Melzar's\nMaze",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2994,
+      "y": 9571,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Muggers",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2990,
+      "y": 9576,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Pirates",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3019,
+      "y": 9587,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Hobgoblins",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3051,
+      "y": 9577,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ice warriors\n& giants",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3057,
+      "y": 9547,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Skeletal wyverns",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2965,
+      "y": 9565,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ice giants",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2152,
+      "y": 5102,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Distillery",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2149,
+      "y": 5081,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Dead people",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2159,
+      "y": 5170,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Nothing\ninteresting\nhappens\nhere",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2720,
+      "y": 5248,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Agility course",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2715,
+      "y": 5270,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Wire\nmachine",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2697,
+      "y": 5319,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Bone\ncollector",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2719,
+      "y": 5322,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Market",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2704,
+      "y": 5368,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Oldak's\nteleportation\nlaboratory",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2692,
+      "y": 5304,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ur-meg",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2716,
+      "y": 5344,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ur-zek & Ur-taal",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2746,
+      "y": 5342,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Tegdak",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2723,
+      "y": 5331,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ur-vass",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2720,
+      "y": 5375,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Lower level",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 3052,
+      "y": 9809,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Beware of\nthe scorpions",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3034,
+      "y": 9736,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Mining Guild",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3058,
+      "y": 9776,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Access to\nFalador",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2969,
+      "y": 9819,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Hammerspike's\nhangout",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2985,
+      "y": 9806,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Boot",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3744,
+      "y": 5695,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Lower level",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 2908,
+      "y": 5270,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Saradomin's\nEncampment",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2875,
+      "y": 5216,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ancient\nPrison",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2663,
+      "y": 9570,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Moss giants",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2666,
+      "y": 9523,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Dogs",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2664,
+      "y": 9495,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Fire\ngiants",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2710,
+      "y": 9521,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Red dragons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2712,
+      "y": 9485,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Black demons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2736,
+      "y": 9497,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Bronze\ndragons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2721,
+      "y": 9446,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Iron & steel\ndragons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2656,
+      "y": 9440,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Bronze, iron &\nsteel dragons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2784,
+      "y": 9568,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Agility\nArena",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2848,
+      "y": 9504,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Jogres",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2836,
+      "y": 9653,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Skeletons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2856,
+      "y": 9638,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Elvarg",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2836,
+      "y": 9610,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Lesser demons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2834,
+      "y": 9561,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Lesser demons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2834,
+      "y": 9586,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Red Spiders",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2857,
+      "y": 9572,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Skeletons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2879,
+      "y": 10201,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Palace",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2842,
+      "y": 10141,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "River Kelda",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2836,
+      "y": 10166,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Dondakan's\nrock",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2928,
+      "y": 10170,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Minecarts",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2930,
+      "y": 10194,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Blast\nFurnace",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2914,
+      "y": 10188,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Brewery",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2827,
+      "y": 10213,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Black\nGuard\nH.Q.",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2862,
+      "y": 10225,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Library",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2790,
+      "y": 10132,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Trolls",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2518,
+      "y": 10258,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Miscellania\nExpansion",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2600,
+      "y": 10275,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Sea snakes",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2656,
+      "y": 10400,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Here be\npenguins",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2845,
+      "y": 10343,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Salt Mine",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2479,
+      "y": 10406,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Basilisks",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2464,
+      "y": 10402,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Basilisks",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2455,
+      "y": 10388,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Basilisk\nKnights",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2420,
+      "y": 10390,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Basilisk\nKnights",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2420,
+      "y": 10422,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Dagannoth",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2449,
+      "y": 10441,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Dagannoth",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2479,
+      "y": 10439,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Dagannoth",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3167,
+      "y": 9635,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "H.A.M. Cult",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3104,
+      "y": 9655,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Draynor Sewers",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3327,
+      "y": 9632,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Mine",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3240,
+      "y": 9704,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Watermill\ncellar",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3168,
+      "y": 9758,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Champions'\nChallenge",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3102,
+      "y": 9561,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Wizards' Tower",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3072,
+      "y": 9763,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Draynor Manor\nbasement",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3245,
+      "y": 9773,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "VTAM Corporation",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3196,
+      "y": 9822,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Bank vault",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3264,
+      "y": 9630,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Goblin Maze",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3220,
+      "y": 9620,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Lumbridge\nCastle\ncellar",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3230,
+      "y": 9546,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Giant frogs",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3110,
+      "y": 9838,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Hill giants",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3086,
+      "y": 9932,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Chronozon",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3263,
+      "y": 9904,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Here be\ndead stuff",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3130,
+      "y": 9935,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Thugs",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3080,
+      "y": 9892,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Dave's\nBasement\nof Doom",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3088,
+      "y": 9951,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Poison spiders",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3121,
+      "y": 9899,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Skeletons\n& zombies",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3119,
+      "y": 9996,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Earth warriors",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3109,
+      "y": 9942,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Skeletons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3092,
+      "y": 9965,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Black demons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3112,
+      "y": 9932,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Chaos\ndruids",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3123,
+      "y": 9865,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Hobgoblins",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3179,
+      "y": 9884,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Red Spiders",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3134,
+      "y": 9955,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Red Spiders",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3239,
+      "y": 9872,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Rats",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3168,
+      "y": 9696,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Sourhog Cave",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3300,
+      "y": 9869,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Scurrius\nThe Rat King",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1760,
+      "y": 5188,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Here be a\nbig mole",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3680,
+      "y": 9888,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ectofuntus",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3680,
+      "y": 9960,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Brewery",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3537,
+      "y": 9889,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Obstacle\ncourse",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3560,
+      "y": 9866,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Skullball",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3488,
+      "y": 9696,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Shades",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3519,
+      "y": 9960,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Here be odd stuff",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3423,
+      "y": 9877,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Mausoleum",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3667,
+      "y": 9824,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Here be\nspiders",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3632,
+      "y": 9815,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Araxxor",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3775,
+      "y": 9407,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Cave horrors\n&\nalbino bats",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3060,
+      "y": 5578,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Altar",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3018,
+      "y": 5578,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Lizards &\nZamorak fighters",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2792,
+      "y": 10001,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Cave crawlers",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2796,
+      "y": 10019,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Rock\nslugs",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2792,
+      "y": 10037,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Cockatrice",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2761,
+      "y": 10012,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Pyrefiends",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2744,
+      "y": 10004,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Basilisks",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2705,
+      "y": 10032,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Jellies",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2716,
+      "y": 10011,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Turoth",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2701,
+      "y": 10001,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Kurask",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2718,
+      "y": 9984,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Lower level",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 1888,
+      "y": 5184,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "War",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1907,
+      "y": 5227,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Gift of\nPeace",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2016,
+      "y": 5184,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Famine",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2022,
+      "y": 5221,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Grain of\nPlenty",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2144,
+      "y": 5248,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Pestilence",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2144,
+      "y": 5283,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Box of\nHealth",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2336,
+      "y": 5184,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Death",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2344,
+      "y": 5216,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Cradle of\nLife",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2459,
+      "y": 9832,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Bloodvelds",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2479,
+      "y": 9806,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ankou",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2457,
+      "y": 9788,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Aberrant\nSpectres",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2401,
+      "y": 9779,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Fire\ngiants",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2424,
+      "y": 9793,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Hellhounds",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2401,
+      "y": 9827,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Brimstail",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2895,
+      "y": 9833,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Cauldron of\nThunder",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2908,
+      "y": 9689,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Black Knights'\nBase",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2861,
+      "y": 9845,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Hellhounds",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2812,
+      "y": 9836,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Fire Obelisk",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2839,
+      "y": 9829,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Black dragons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2857,
+      "y": 9806,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Poison\nspiders",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2861,
+      "y": 9737,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Dramen Tree",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2851,
+      "y": 9752,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Greater demons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2934,
+      "y": 9852,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Chaos\ndruids",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2962,
+      "y": 9784,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Animated\naxes",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2920,
+      "y": 9770,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Chaos\ndwarves",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2938,
+      "y": 9790,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Lesser demons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2908,
+      "y": 9807,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Blue\ndragons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2863,
+      "y": 9780,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Black\ndemons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2935,
+      "y": 9754,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Poisonous\nscorpions",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2842,
+      "y": 9766,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Zombies",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2920,
+      "y": 9972,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Cyclopes",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2860,
+      "y": 9948,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ice Queen's\nLair",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2918,
+      "y": 9889,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Fountain\nof Heroes",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2853,
+      "y": 9872,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Mountain\ndwarves",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2908,
+      "y": 9872,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Nora T. Hagg's\ncellar",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1310,
+      "y": 1253,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Key Master",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1310,
+      "y": 1277,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Beware of\nthe dog",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2966,
+      "y": 9738,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Crypt",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3087,
+      "y": 5293,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Anger",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3087,
+      "y": 5263,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Hopelessness",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3122,
+      "y": 5258,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Confusion",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3122,
+      "y": 5298,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Fear",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2826,
+      "y": 10076,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Jail",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2856,
+      "y": 10084,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Goutweed\nstore",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2398,
+      "y": 5160,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Fight Pit",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2400,
+      "y": 5092,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Fight Cave",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2496,
+      "y": 5140,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Mor Ul Rek",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2272,
+      "y": 5337,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "The Inferno",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3166,
+      "y": 4547,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Exit",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3150,
+      "y": 4650,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Terror dogs",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3184,
+      "y": 4544,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Lower level",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 2496,
+      "y": 10112,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Sub-level 1",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 2467,
+      "y": 10147,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Dagannoth",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2522,
+      "y": 10122,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Dagannoth",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2523,
+      "y": 10165,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Giant rock crabs",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2506,
+      "y": 10145,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Wallasalki",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1888,
+      "y": 4352,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Sub-level 5",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 1898,
+      "y": 4400,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Rock\nlobsters",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1895,
+      "y": 4368,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Dagannoth",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1950,
+      "y": 4362,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Rock\nlobsters",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2888,
+      "y": 4360,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Sub-level 6",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 2888,
+      "y": 4384,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Dagannoth Kings",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3022,
+      "y": 10354,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Wine of\nZamorak",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3053,
+      "y": 10346,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Fire\ngiants",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3021,
+      "y": 10328,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Shadow\nspiders",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3029,
+      "y": 10312,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Chaos\ndwarves",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3046,
+      "y": 10321,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Hill giants",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3022,
+      "y": 10248,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Greater demons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3048,
+      "y": 10272,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Black dragons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2272,
+      "y": 4705,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "King\nBlack\nDragon",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3070,
+      "y": 10261,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Poison\nspiders",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2999,
+      "y": 10350,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Agility\ncourse\nspikes",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2533,
+      "y": 4704,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Mage Arena\nbank",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3046,
+      "y": 10138,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "God Wars\nDungeon",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3235,
+      "y": 10347,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Beware of\nthe scorpions",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3364,
+      "y": 10161,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Black\ndragons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3444,
+      "y": 10085,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Hellhounds",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3402,
+      "y": 10127,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Green\ndragons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3414,
+      "y": 10073,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Green\ndragons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3337,
+      "y": 10136,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Lesser demons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3361,
+      "y": 10121,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Black demons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3430,
+      "y": 10151,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Greater\ndemons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3359,
+      "y": 10080,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ankou",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3341,
+      "y": 10058,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ice giants",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3341,
+      "y": 10164,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Abyssal\ndemons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3431,
+      "y": 10105,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Jellies",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3336,
+      "y": 10106,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Greater\nnechryael",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3441,
+      "y": 10124,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Dust devils",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3359,
+      "y": 10328,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Callisto's Den",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2586,
+      "y": 9489,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Wizards'\nGuild",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2614,
+      "y": 9524,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Salarin the\nTwisted",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2576,
+      "y": 9568,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Poison spiders",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2408,
+      "y": 9438,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Smoke devils",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2362,
+      "y": 9456,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Thermonuclear\nSmoke Devil",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2482,
+      "y": 4452,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Market",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2447,
+      "y": 4429,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Throne room",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2422,
+      "y": 4375,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Beware of the\nmushrooms",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2452,
+      "y": 4478,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Shrine",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2386,
+      "y": 4427,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Otherworldly\nbeings",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2428,
+      "y": 4446,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Puro-puro",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2383,
+      "y": 4380,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Tanglefeet",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3223,
+      "y": 6161,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Gwenith",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3220,
+      "y": 6009,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Iorwerth\nCamp",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3264,
+      "y": 6016,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Tirannwn",
+    "fontScale": 2,
+    "fontColor": "#FF981F"
+  },
+  {
+    "position": {
+      "x": 3363,
+      "y": 6047,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Arandar",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3264,
+      "y": 6080,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Prifddinas",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3616,
+      "y": 10208,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Wyverns",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3616,
+      "y": 10272,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Wyverns\nTask Only",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3808,
+      "y": 10112,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Lower level",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 3787,
+      "y": 10156,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "A",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3815,
+      "y": 10172,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "B",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3830,
+      "y": 10157,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "C",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2522,
+      "y": 9299,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Chinchompas",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2158,
+      "y": 9336,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Greater\ndemons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2121,
+      "y": 9330,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Fire\ngiants",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2127,
+      "y": 9306,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Blue\ndragons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2154,
+      "y": 9296,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Iron\ndragons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1719,
+      "y": 10068,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Lesser demons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1722,
+      "y": 10087,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Black\ndemons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1565,
+      "y": 9891,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ents",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1622,
+      "y": 10084,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Brutal black, blue\n& red dragons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1648,
+      "y": 10095,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Bronze & iron\ndragons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1602,
+      "y": 10059,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Steel\ndragons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1634,
+      "y": 10068,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Fire\ngiants",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1457,
+      "y": 9907,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Fire\ngiants",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1650,
+      "y": 10065,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Hellhounds",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1639,
+      "y": 10048,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Skeletons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1663,
+      "y": 10075,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Hill giants",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1653,
+      "y": 10037,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Hill giants",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1635,
+      "y": 10012,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Hill giants",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1435,
+      "y": 9886,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Hill giants",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1664,
+      "y": 10048,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Altar",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1801,
+      "y": 9950,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Altar",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1670,
+      "y": 10091,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Abyssal\ndemons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1701,
+      "y": 10102,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Greater demons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1681,
+      "y": 10073,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Bloodvelds",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1691,
+      "y": 10017,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Bloodvelds",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1626,
+      "y": 10028,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Bloodvelds",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1700,
+      "y": 10083,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Nechryael",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1694,
+      "y": 10064,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ghosts",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1664,
+      "y": 10025,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ghosts",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1686,
+      "y": 10044,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Moss giants",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1660,
+      "y": 10008,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Moss giants",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1424,
+      "y": 9867,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Moss giants",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1457,
+      "y": 9866,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Moss giants",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1724,
+      "y": 10054,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Jellies",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1688,
+      "y": 9999,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Jellies",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1715,
+      "y": 10025,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Dust devils",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1714,
+      "y": 9997,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Sand\ncrabs",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1664,
+      "y": 9997,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Dagannoth",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1603,
+      "y": 10044,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Shades",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1613,
+      "y": 10010,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Spectres",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1615,
+      "y": 9994,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Banshees",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1642,
+      "y": 9994,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ankou",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1650,
+      "y": 10018,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Cyclopes\n& Axes",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1640,
+      "y": 10033,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Animated\naxes",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1770,
+      "y": 10143,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "The Warrens",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1683,
+      "y": 9823,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Crabclaw Caves",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1850,
+      "y": 9939,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Undead\ndruids",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1811,
+      "y": 9968,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Undead\ndruids",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1801,
+      "y": 9939,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Undead\ndruids",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1822,
+      "y": 9936,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Red dragons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1811,
+      "y": 9951,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Bone\nBurner",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1842,
+      "y": 9960,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Temple Spiders",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1844,
+      "y": 9902,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Sarachnis",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1308,
+      "y": 9963,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Lizardman\nCaves",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1248,
+      "y": 10089,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Hespori",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1273,
+      "y": 10189,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Wyrms",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1263,
+      "y": 10158,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Wyrms",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1311,
+      "y": 10241,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Hydras",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1310,
+      "y": 10269,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Hydras",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1312,
+      "y": 10207,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Tasakaal",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1368,
+      "y": 10270,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Alchemical\nHydra",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1312,
+      "y": 10292,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Lower level",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 3219,
+      "y": 12369,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Kurask",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3254,
+      "y": 12384,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Kurask",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3227,
+      "y": 12397,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Dark\nbeasts",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3165,
+      "y": 12431,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Dark\nbeasts",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3183,
+      "y": 12456,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Waterfiends",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3228,
+      "y": 12459,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Nechryael",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3223,
+      "y": 12422,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Nechryael",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3253,
+      "y": 12468,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Moss\ngiants",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3238,
+      "y": 12437,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Bloodvelds",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3251,
+      "y": 12421,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Bloodvelds",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3298,
+      "y": 12453,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Trahaearn\nMine",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3035,
+      "y": 6051,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Zalcano",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3184,
+      "y": 12405,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Elves",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2623,
+      "y": 6207,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Lower level",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 3456,
+      "y": 5824,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Desert Island",
+    "fontScale": 2,
+    "fontColor": "#FF981F"
+  },
+  {
+    "position": {
+      "x": 3431,
+      "y": 5845,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "The Mountain",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3500,
+      "y": 5873,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Trinity\nOutpost",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3406,
+      "y": 5804,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Debtor\nHideout",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3476,
+      "y": 5791,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Moser\nSettlement",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3463,
+      "y": 5767,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Rocky\nOutcrop",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1696,
+      "y": 6104,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Tutorial Island",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3552,
+      "y": 6120,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Wild Varrock",
+    "fontScale": 2,
+    "fontColor": "#FF981F"
+  },
+  {
+    "position": {
+      "x": 3496,
+      "y": 6072,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Hut",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3567,
+      "y": 6054,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Stone Circle",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3598,
+      "y": 6067,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Court of Chaos",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3497,
+      "y": 6118,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Old Manor",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3552,
+      "y": 6107,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Town Center",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3594,
+      "y": 6113,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Blank Tower",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3500,
+      "y": 6169,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Trading Post",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3552,
+      "y": 6160,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Dark Warrior's\nPalace",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3598,
+      "y": 6164,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Pillars of Sacrifice",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2956,
+      "y": 5806,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ramarno",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2971,
+      "y": 5823,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Camdozaal\nVault",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2937,
+      "y": 5773,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Offering\nAltar",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3010,
+      "y": 5798,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Golem\nWorkshop",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2924,
+      "y": 5814,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Camdozaal\nMines",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2970,
+      "y": 4794,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Sire",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2980,
+      "y": 4857,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Sire",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3105,
+      "y": 4858,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Sire",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3110,
+      "y": 4793,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Sire",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2584,
+      "y": 6441,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Palace",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2592,
+      "y": 6369,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Science\nDistrict",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2657,
+      "y": 6427,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Residential\nDistrict",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2656,
+      "y": 6372,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Sunken\nCathedral",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3370,
+      "y": 11487,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Kovac",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3308,
+      "y": 9530,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Soldiers",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3330,
+      "y": 9486,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Soldiers",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3278,
+      "y": 9485,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Guardians",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3488,
+      "y": 9504,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Queen's\nChamber",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3298,
+      "y": 9503,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Kalphite\nCave",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3488,
+      "y": 9535,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Kalphite\nLair",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1825,
+      "y": 9509,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Fortis\nColosseum",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1685,
+      "y": 9516,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Crypt",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1641,
+      "y": 9576,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Barracks",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1394,
+      "y": 9327,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Alchemical\nSociety",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1451,
+      "y": 9329,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Villa\nLucens",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1360,
+      "y": 9316,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Moonrise Brewery\nand Winery",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1393,
+      "y": 9635,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "The\nBlood Moon",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1441,
+      "y": 9683,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "The\nBlue Moon",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1489,
+      "y": 9635,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "The\nEclipse Moon",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1377,
+      "y": 9700,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Earthbound\nCavern",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1505,
+      "y": 9700,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Streambound\nCavern",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1366,
+      "y": 9568,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ancient\nPrison",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1514,
+      "y": 9583,
+      "z": 0
+    },
+    "spriteId": -666,
+    "text": "Ancient\nShrine",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1743,
+      "y": 5375,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Upper level",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 1762,
+      "y": 5338,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Mithril\ndragons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1751,
+      "y": 5290,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Ancient\nForge",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3042,
+      "y": 9581,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Upper level",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 2696,
+      "y": 5277,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Station",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2718,
+      "y": 5367,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Council\nchamber",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2733,
+      "y": 5366,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Ur-tag",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2742,
+      "y": 5337,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Nursery",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2720,
+      "y": 5375,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Middle level",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 3712,
+      "y": 5648,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Motherlode Mine",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3744,
+      "y": 5695,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Upper level",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 2848,
+      "y": 9496,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Jogres",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2848,
+      "y": 9535,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Upper level",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 2400,
+      "y": 10272,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Trolls",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3847,
+      "y": 9762,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Lesser\ndemons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3808,
+      "y": 9831,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Greater\ndemons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3866,
+      "y": 9775,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Pyrefiends",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3808,
+      "y": 9762,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "The\nNightmare",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3808,
+      "y": 9747,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Shura",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2708,
+      "y": 9972,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Kurask",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2718,
+      "y": 9991,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Upper level",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 2800,
+      "y": 9820,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Black dragons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2930,
+      "y": 9817,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Blue\ndragons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2900,
+      "y": 9855,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Upper level",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 2848,
+      "y": 10054,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Burntmeat's\nKitchen",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3168,
+      "y": 4544,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Middle level",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 1888,
+      "y": 4352,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Sub-level 4",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 1802,
+      "y": 4387,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Wallasalki",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1847,
+      "y": 4360,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Dagannoth",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1849,
+      "y": 4389,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Dagannoth",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1870,
+      "y": 4408,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Dagannoth",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1944,
+      "y": 4376,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Rock lobsters",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3295,
+      "y": 10202,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Vet'ion's Rest",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3772,
+      "y": 10288,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Underwater",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2011,
+      "y": 8989,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Ogresses",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1966,
+      "y": 9042,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Ogresses",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2060,
+      "y": 9006,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Bank vault",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1936,
+      "y": 8992,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Dragons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1894,
+      "y": 9003,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Baby dragons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1438,
+      "y": 10066,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Black demons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1440,
+      "y": 10111,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Lower level",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 1440,
+      "y": 10084,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Voice of Yama",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1504,
+      "y": 9983,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Lower level",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 1312,
+      "y": 10079,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Lizardman\nTemple",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1312,
+      "y": 10242,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Drakes",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1348,
+      "y": 10241,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Drakes",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1335,
+      "y": 10185,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Sulphur\nlizards",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1280,
+      "y": 10208,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Greater\ndemons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1318,
+      "y": 10268,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Middle level",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 3033,
+      "y": 6115,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "The Gauntlet",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2623,
+      "y": 6207,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Middle level",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 1481,
+      "y": 9506,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Wolf\nDen",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1558,
+      "y": 9459,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Hunter\nGuild",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1440,
+      "y": 9568,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Cam Torum",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1508,
+      "y": 9542,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Mine",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1440,
+      "y": 9556,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Market",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1440,
+      "y": 9518,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "City\nEntrance",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1440,
+      "y": 9600,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Neypotzli\nEntrance",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1441,
+      "y": 9633,
+      "z": 1
+    },
+    "spriteId": -666,
+    "text": "Antechamber",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2720,
+      "y": 5375,
+      "z": 2
+    },
+    "spriteId": -666,
+    "text": "Upper level",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 2909,
+      "y": 5363,
+      "z": 2
+    },
+    "spriteId": -666,
+    "text": "Zamorak's\nFortress",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2837,
+      "y": 5280,
+      "z": 2
+    },
+    "spriteId": -666,
+    "text": "Armadyl's\nEyrie",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2832,
+      "y": 5344,
+      "z": 2
+    },
+    "spriteId": -666,
+    "text": "Bandos's\nStronghold",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2913,
+      "y": 6371,
+      "z": 2
+    },
+    "spriteId": -666,
+    "text": "Main\nBlock",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2900,
+      "y": 6433,
+      "z": 2
+    },
+    "spriteId": -666,
+    "text": "Administration",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2991,
+      "y": 6351,
+      "z": 2
+    },
+    "spriteId": -666,
+    "text": "Refugee\nCamp",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2659,
+      "y": 9599,
+      "z": 2
+    },
+    "spriteId": -666,
+    "text": "Upper level",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 2634,
+      "y": 9563,
+      "z": 2
+    },
+    "spriteId": -666,
+    "text": "Fire\ngiants",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2634,
+      "y": 9499,
+      "z": 2
+    },
+    "spriteId": -666,
+    "text": "Greater demons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2669,
+      "y": 9578,
+      "z": 2
+    },
+    "spriteId": -666,
+    "text": "Baby green\ndragons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2339,
+      "y": 10337,
+      "z": 2
+    },
+    "spriteId": -666,
+    "text": "Essence\nMine",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3230,
+      "y": 9517,
+      "z": 2
+    },
+    "spriteId": -666,
+    "text": "Chasm of\nTears",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3260,
+      "y": 9522,
+      "z": 2
+    },
+    "spriteId": -666,
+    "text": "Tears of\nGuthix",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2829,
+      "y": 10082,
+      "z": 2
+    },
+    "spriteId": -666,
+    "text": "Troll\ngenerals",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3152,
+      "y": 4544,
+      "z": 2
+    },
+    "spriteId": -666,
+    "text": "Upper level",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 1888,
+      "y": 4352,
+      "z": 2
+    },
+    "spriteId": -666,
+    "text": "Sub-level 3",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 1794,
+      "y": 4383,
+      "z": 2
+    },
+    "spriteId": -666,
+    "text": "Wallasalki",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1816,
+      "y": 4398,
+      "z": 2
+    },
+    "spriteId": -666,
+    "text": "Dagannoth",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1812,
+      "y": 4367,
+      "z": 2
+    },
+    "spriteId": -666,
+    "text": "Giant\nrock crabs",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1849,
+      "y": 4382,
+      "z": 2
+    },
+    "spriteId": -666,
+    "text": "Dagannoth",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1939,
+      "y": 4390,
+      "z": 2
+    },
+    "spriteId": -666,
+    "text": "Rock lobsters",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 2986,
+      "y": 4386,
+      "z": 2
+    },
+    "spriteId": -666,
+    "text": "Corporeal\nBeast",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3423,
+      "y": 10203,
+      "z": 2
+    },
+    "spriteId": -666,
+    "text": "Silk Chasm",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1440,
+      "y": 10111,
+      "z": 2
+    },
+    "spriteId": -666,
+    "text": "Middle level",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 1440,
+      "y": 10080,
+      "z": 2
+    },
+    "spriteId": -666,
+    "text": "Greater demons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1504,
+      "y": 9983,
+      "z": 2
+    },
+    "spriteId": -666,
+    "text": "Middle level",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 1282,
+      "y": 10212,
+      "z": 2
+    },
+    "spriteId": -666,
+    "text": "Fire\ngiants",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1342,
+      "y": 10201,
+      "z": 2
+    },
+    "spriteId": -666,
+    "text": "Hellhounds",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1310,
+      "y": 10228,
+      "z": 2
+    },
+    "spriteId": -666,
+    "text": "Upper level",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 2623,
+      "y": 6207,
+      "z": 2
+    },
+    "spriteId": -666,
+    "text": "Upper level",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 3474,
+      "y": 9493,
+      "z": 2
+    },
+    "spriteId": -666,
+    "text": "Soldiers",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3510,
+      "y": 9498,
+      "z": 2
+    },
+    "spriteId": -666,
+    "text": "Guardians",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3424,
+      "y": 9924,
+      "z": 3
+    },
+    "spriteId": -666,
+    "text": "Slayer\nTower",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3397,
+      "y": 9980,
+      "z": 3
+    },
+    "spriteId": -666,
+    "text": "Nechryael",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3447,
+      "y": 9970,
+      "z": 3
+    },
+    "spriteId": -666,
+    "text": "Abyssal\ndemons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3395,
+      "y": 9930,
+      "z": 3
+    },
+    "spriteId": -666,
+    "text": "Bloodvelds",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3452,
+      "y": 9935,
+      "z": 3
+    },
+    "spriteId": -666,
+    "text": "Gargoyles",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1888,
+      "y": 4352,
+      "z": 3
+    },
+    "spriteId": -666,
+    "text": "Sub-level 2",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 1795,
+      "y": 4403,
+      "z": 3
+    },
+    "spriteId": -666,
+    "text": "Wallasalki",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1836,
+      "y": 4410,
+      "z": 3
+    },
+    "spriteId": -666,
+    "text": "Giant\nrock crabs",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1826,
+      "y": 4374,
+      "z": 3
+    },
+    "spriteId": -666,
+    "text": "Dagannoth",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1972,
+      "y": 4400,
+      "z": 3
+    },
+    "spriteId": -666,
+    "text": "Rock\nlobsters",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3776,
+      "y": 10176,
+      "z": 3
+    },
+    "spriteId": -666,
+    "text": "Volcano Mine",
+    "fontScale": 1,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 3808,
+      "y": 10144,
+      "z": 3
+    },
+    "spriteId": -666,
+    "text": "Upper level",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 1440,
+      "y": 10111,
+      "z": 3
+    },
+    "spriteId": -666,
+    "text": "Upper level",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  },
+  {
+    "position": {
+      "x": 1440,
+      "y": 10088,
+      "z": 3
+    },
+    "spriteId": -666,
+    "text": "Lesser demons",
+    "fontScale": 0,
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "position": {
+      "x": 1504,
+      "y": 9983,
+      "z": 3
+    },
+    "spriteId": -666,
+    "text": "Upper level",
+    "fontScale": 1,
+    "fontColor": "#FFFF00"
+  }
